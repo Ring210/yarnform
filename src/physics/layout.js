@@ -200,10 +200,23 @@ function placeWrapped(pos, topo, part, layer) {
 
   const centre = meanOf(pos, ids)
   const firstZ = meanOf(pos, rounds[0].stitches)[2]
+  // A band worked sideways (many short rows, e.g. a ribbed brim) wraps
+  // the other way: row depth goes around, row width hangs down.
+  let spanX = 0
+  let spanZ = 0
+  if (part.flat) {
+    const xs = ids.map((i) => pos[i * 3])
+    const zs = ids.map((i) => pos[i * 3 + 2])
+    spanX = Math.max(...xs) - Math.min(...xs)
+    spanZ = Math.max(...zs) - Math.min(...zs)
+  }
+  const sideways = part.flat && spanZ > spanX * 1.5
+  const minX = sideways ? Math.min(...ids.map((i) => pos[i * 3])) : 0
   const local = ids.map((i) => {
     const x = pos[i * 3] - centre[0]
     const z = pos[i * 3 + 2] - centre[2]
     if (band) return { angle: Math.atan2(x, z), v: pos[i * 3 + 1] - pos[part.start * 3 + 1] }
+    if (sideways) return { u: pos[i * 3 + 2] - firstZ, v: pos[i * 3] - minX }
     return { u: x, v: part.flat ? Math.abs(pos[i * 3 + 2] - firstZ) : z + ownRadius }
   })
   const deepest = Math.max(...local.map((l) => l.v))

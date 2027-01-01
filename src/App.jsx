@@ -176,7 +176,7 @@ export default function App() {
           {helpOpen && (
             <div className="code border-t border-line px-4 py-2 text-muted">
               <div>mr, ch, sc, inc, dec, hdc, dc, slst</div>
-              <div>extras: hdc inc, dc inc, fpdc, bpdc, sk</div>
+              <div>extras: hdc inc, dc inc, fpdc, bpdc, fptr, bptr, pc, sk</div>
               <div>[sc 2, inc] x 6 &nbsp; (2 sc, inc) * 6 &nbsp; inc around</div>
               <div>Rnd 1: … (6) &nbsp; Rnds 7-9: … &nbsp; Row 2: turn, sc 16</div>
               <div>[Color: #E07A5F] [Yarn: Merino] [Orient: down]</div>

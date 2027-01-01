@@ -18,6 +18,11 @@ export const STITCHES = {
   dcdec:  { label: 'dc decrease',       consume: 2, produce: 1, height: 1.8,  width: 1,    base: 'dc' },
   fpdc:   { label: 'Front post dc',     consume: 1, produce: 1, height: 1.8,  width: 1,    base: 'dc', relief: 1 },
   bpdc:   { label: 'Back post dc',      consume: 1, produce: 1, height: 1.8,  width: 1,    base: 'dc', relief: -1 },
+  fptr:   { label: 'Front post treble', consume: 1, produce: 1, height: 2.4, width: 1,    base: 'dc', relief: 1 },
+  bptr:   { label: 'Back post treble',  consume: 1, produce: 1, height: 2.4, width: 1,    base: 'dc', relief: -1 },
+  fptr2tog:{ label: 'fptr decrease',    consume: 2, produce: 1, height: 2.4, width: 1,    base: 'dc', relief: 1 },
+  fptrdec:{ label: 'fptr decrease',    consume: 2, produce: 1, height: 2.4, width: 1,    base: 'dc', relief: 1 },
+  pc:     { label: 'Popcorn',           consume: 1, produce: 1, height: 1.4, width: 1,    base: 'hdc', relief: 1.6 },
   slst:   { label: 'Slip stitch',       consume: 1, produce: 1, height: 0.45, width: 0.9,  base: 'slst' },
   sk:     { label: 'Skip',              consume: 1, produce: 0, height: 0,    width: 0,    base: 'sk' },
 }

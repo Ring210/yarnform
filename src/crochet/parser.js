@@ -11,6 +11,11 @@ import { STITCHES, DEFAULT_COLOR, MAX_STITCHES } from './stitches.js'
 
 // Multi-word phrases are folded into single words before tokenising.
 const PHRASES = [
+  [/\bsl[\s-]*st\s+in\s+(the\s+)?tch\b/g, 'join'],
+  [/\b(fptr|bptr)2tog\s+over\s+(the\s+)?next\s+2\s+sts?(\s+\d+\s+(rounds?|rows?)\s+below)?\b/g, '$1dec'],
+  [/\b(fptr|bptr)\s+in\s+(the\s+)?next\s+(\d+)\s+sts?(\s+\d+\s+(rounds?|rows?)\s+below)?\b/g, '$1 $3'],
+  [/\b(fptr|bptr)\s+in\s+(the\s+)?next\s+st(\s+\d+\s+(rounds?|rows?)\s+below)?\b/g, '$1'],
+  [/\b(hdc|dc|sc)2tog\s+over\s+(the\s+)?next\s+2\s+sts?\b/g, '$1dec'], 
   [/\bmagic\s+(ring|circle)\b/g, 'mr'],
   [/\bsl[\s-]*st\s+(to\s+join|(in(to)?|to)\s+(the\s+)?(first|1st|top)(\s+(st|sc|dc|hdc|stitch|ch))?)\b/g, 'join'],
   [/\bslst\s+(to\s+join|(in(to)?|to)\s+(the\s+)?(first|1st|top)(\s+(st|sc|dc|hdc|stitch|ch))?)\b/g, 'join'],

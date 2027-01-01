@@ -18,7 +18,7 @@ Parses written US crochet patterns and simulates the finished piece as yarn in 3
 
 ## Notes
 
-- Extensions beyond the basic stitch list: fpdc, bpdc, sk, hdc/dc increases and decreases.
+- Extensions beyond the basic stitch list: fpdc, bpdc, fptr, bptr, fptr2tog, pc (popcorn), sk, hdc/dc increases and decreases.
 - Post-stitch ribbing is a rendering offset; it does not change the physics.
 - Tension readings are in relative units, not calibrated forces.
 - The initial shape is estimated from stitch counts, then relaxed by the solver.

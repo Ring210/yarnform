@@ -1,5 +1,5 @@
 // Line-level syntax colouring for crochet notation.
-const TOKEN = /(\/\/.*$)|(\[\s*(?:color|colour|yarn|orient|shape|part|attach|wrap|wear|eye|nose|mouth)\s*:[^\]]*\])|((?:\(\s*\d+\s*(?:sts?|stitches)?\s*\)|=\s*\d+(?:\s*sts?)?)\s*\.?\s*$)|(\b(?:hdcinc|dcinc|inc)\b)|(\b(?:sc2tog|dc2tog|hdc2tog|invdec|hdcdec|dcdec|dec)\b)|(\b(?:hdc|fpdc|bpdc|sc|dc)(?=\b|\d))|(\b(?:magic ring|mr|ch|slst|sl st|sk|turn|join|around)\b)|(\d+)|([[\]()*×]|\bx(?=\s*\d))/gi
+const TOKEN = /(\/\/.*$)|(\[\s*(?:color|colour|yarn|orient|shape|part|attach|wrap|wear|eye|nose|mouth)\s*:[^\]]*\])|((?:\(\s*\d+\s*(?:sts?|stitches)?\s*\)|=\s*\d+(?:\s*sts?)?)\s*\.?\s*$)|(\b(?:hdcinc|dcinc|inc)\b)|(\b(?:fptr2tog|sc2tog|dc2tog|hdc2tog|invdec|fptrdec|hdcdec|dcdec|dec)\b)|(\b(?:fptr|bptr|pc|hdc|fpdc|bpdc|sc|dc)(?=\b|\d))|(\b(?:magic ring|mr|ch|slst|sl st|sk|turn|join|around)\b)|(\d+)|([[\]()*×]|\bx(?=\s*\d))/gi
 const CLASSES = [null, 'tk-comment', 'tk-directive', 'tk-count', 'tk-inc', 'tk-dec', 'tk-stitch', 'tk-special', 'tk-number', 'tk-group']
 
 export function highlight(line) {

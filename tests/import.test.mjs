@@ -140,3 +140,11 @@ R3: *sc, inc* rep around (18 sts)`)
   const parsed = parsePattern(r.text)
   assert.equal(parsed.total, 1 + 6 + 12 + 18) // +1 magic-ring node
 })
+
+test('post stitches, popcorn and tch joins parse', () => {
+  const p = parsePattern(`Rnd 1: ch 10 (10)
+Rnd 2: hdc 2, pc 1, hdc 7, sl st in tch, turn (10)
+Rnd 3: ch 2, hdc 2, fptr in next 2 sts 2 rounds below, hdc 6, turn (10)
+Rnd 4: hdc 2, fptr2tog over next 2 sts 2 rounds below, hdc 6 (9)`)
+  assert.deepEqual(p.diagnostics.filter((d) => d.severity === 'error'), [])
+})

@@ -1,0 +1,56 @@
+# Drexel Beanie - Yarnform notation (US terms)
+# Source: https://tlycblog.com/drexel-beanie-free-crochet-pattern/
+# Structure: Brim = 61 rows of 8 sc (BLO ribbing, worked
+# sideways, ends joined). Body = 22 rounds worked into
+# the row ends of the brim. Crown decreases close the top.
+# Materials: bulky (#5) yarn x2, 5mm hook (brim),
+# 6mm hook (body), tapestry needle, pom pom optional.
+# Finished size: 10 in wide x 9 in tall laid flat,
+# head circumference 20-23 in.
+# Starting ch 2 does NOT count as a stitch.
+# pc = popcorn (5 dc in one st). fptr2tog = front post
+# treble 2 together.
+# Modelling: joined/turned rounds are spiral rounds here,
+# so "ch 2 / sl st in tch / turn" is omitted. The brim is
+# a separate wrapped part below Body Round 1.
+# Set Yarn Weight = Bulky, stuffing = 0, gravity low.
+[Orient: down]
+
+[Part: Body, unstuffed]
+[Yarn: Wool]
+[Color: #8A6D4B]
+# Rnd 1 is the foundation the 61 hdc of original
+# Round 1 stand on; Rnds 2-23 = original Rounds 1-22.
+Rnd 1: ch 61 (61)
+Rnd 2: hdc 61 (61)
+Rnd 3: hdc around (61)
+Rnd 4: hdc 2, [fptr 2, hdc 1, pc 1, hdc 1] x 11, fptr 2, hdc 2 (61)
+Rnd 5: hdc around (61)
+Rnd 6: hdc 2, [fptr 2, hdc 3] x 11, fptr 2, hdc 2 (61)
+Rnd 7: hdc around (61)
+Rnd 8: hdc 2, [fptr 2, hdc 1, pc 1, hdc 1] x 11, fptr 2, hdc 2 (61)
+Rnd 9: hdc around (61)
+Rnd 10: hdc 2, [fptr 2, hdc 3] x 11, fptr 2, hdc 2 (61)
+Rnd 11: hdc around (61)
+Rnd 12: hdc 2, [fptr 2, hdc 1, pc 1, hdc 1] x 11, fptr 2, hdc 2 (61)
+Rnd 13: hdc around (61)
+Rnd 14: hdc 2, [fptr 2, hdc 3] x 11, fptr 2, hdc 2 (61)
+Rnd 15: hdc around (61)
+Rnd 16: hdc 2, [fptr 2, hdc 1, pc 1, hdc 1] x 11, fptr 2, hdc 2 (61)
+Rnd 17: hdc around (61)
+Rnd 18: hdc 2, [fptr 2, hdc 3] x 11, fptr 2, hdc 2 (61)
+Rnd 19: hdc around (61)
+# Crown decreases (original Rounds 19-22)
+Rnd 20: hdc 2, [fptr2tog, hdc 1, pc 1, hdc 1] x 11, fptr2tog, hdc 2 (49)
+Rnd 21: hdc 3, hdcdec, [hdc 2, hdcdec] x 10, hdc 4 (38)
+Rnd 22: hdc 2, [fptr 1, hdcdec] x 11, fptr 1, hdc 2 (27)
+Rnd 23: hdcdec x 13, hdc 1 (14)
+# Fasten off, weave tail through last round, pull closed.
+
+[Part: Brim, unstuffed]
+[Wrap: rnd 2, angle 0, upward]
+[Color: #8A6D4B]
+Row 1: ch 8 (8)
+Rows 2-61: BLO sc 8, turn (8)
+# Join first and last rows, then Body Round 1 is
+# worked into the 61 row ends.
