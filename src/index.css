@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+/* Layout: pattern IDE on the left, viewport right; stacked (viewport first) on phones.
+   Single dark "CAD bench" look, with a dyer's marigold as the accent. */
+@theme {
+  --color-ink: #11151c;
+  --color-panel: #171c25;
+  --color-well: #0f131a;
+  --color-line: #29313e;
+  --color-fg: #dde3ec;
+  --color-muted: #93a1b5;
+  --color-faint: #66758b;
+  --color-accent: #e9b44c;
+  --color-good: #7fcf9a;
+  --color-bad: #ff7b7b;
+  --font-sans: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+
+:root { color-scheme: dark; --row: 20px; --code: 12.5px; }
+html, body { background: var(--color-ink); color: var(--color-fg); font-family: var(--font-sans); }
+@media (min-width: 64rem) { html, body, #root { height: 100%; } body { overflow: hidden; } }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+
+/* ---- editor ---- */
+@media (pointer: coarse) { :root { --row: 24px; --code: 16px; } }
+.code, .code-input { font-family: var(--font-mono); font-size: var(--code); line-height: var(--row); font-variant-ligatures: none; }
+.code-row { height: var(--row); }
+.row-selected { background: rgb(233 180 76 / 0.2); }
+.row-scrub { background: rgb(89 214 255 / 0.11); }
+.gutter-left, .gutter-right { position: sticky; z-index: 2; flex: none; background: var(--color-well); user-select: none; font-variant-numeric: tabular-nums; }
+.gutter-left { left: 0; width: 3.25rem; padding-right: 0.6rem; text-align: right; }
+.gutter-right { right: 0; width: 4.5rem; padding-right: 0.75rem; text-align: right; }
+.row-selected .gutter-left, .row-selected .gutter-right { background: #3a3222; }
+.row-scrub .gutter-left, .row-scrub .gutter-right { background: #16262f; }
+.code-text { margin: 0; font: inherit; white-space: pre; tab-size: 2; padding-right: 1rem; }
+.code-input {
+  position: absolute; top: 0.5rem; bottom: 0.5rem; left: 3.25rem; right: 4.5rem;
+  width: calc(100% - 7.75rem); padding: 0 1rem 0 0; margin: 0; border: 0; resize: none; overflow: hidden;
+  white-space: pre; tab-size: 2; background: transparent; color: transparent; caret-color: var(--color-fg); z-index: 1;
+}
+.code-input:focus-visible { outline: none; }
+.code-box { border: 1px solid transparent; }
+.code-box:focus-within { border-color: var(--color-accent); }
+.code-input::selection { background: rgb(120 160 220 / 0.35); }
+.tk-comment { color: #5f6f86; }
+.tk-label { color: var(--color-accent); }
+.tk-directive { color: #a9b8d0; }
+.tk-count { color: #8494ab; }
+.tk-inc { color: #8fdc97; }
+.tk-dec { color: #ff9ba6; }
+.tk-stitch { color: #8cc8ff; }
+.tk-special { color: #c8a9ff; }
+.tk-number { color: #f3d9a4; }
+.tk-group { color: #6fd3c1; }
+
+/* ---- controls ---- */
+.btn { border: 1px solid var(--color-line); border-radius: 6px; padding: 0.35rem 0.75rem; font-size: 0.75rem; background: #1d2430; cursor: pointer; }
+.btn:hover { border-color: var(--color-faint); }
+.btn:disabled { opacity: 0.45; cursor: default; }
+.btn-primary { background: var(--color-accent); border-color: var(--color-accent); color: #1c1506; font-weight: 600; }
+.btn-primary:hover { filter: brightness(1.08); }
+.chip { border: 1px solid var(--color-line); border-radius: 4px; padding: 0.05rem 0.4rem; font-size: 0.7rem; cursor: pointer; background: #1d2430; }
+.chip:hover { border-color: var(--color-accent); }
+.select { border: 1px solid var(--color-line); border-radius: 6px; background: #1d2430; color: var(--color-fg); padding: 0.3rem 0.5rem; font-size: 0.75rem; max-width: 16rem; }
+input[type="range"] { accent-color: var(--color-accent); width: 100%; }
+.segmented { display: flex; border: 1px solid var(--color-line); border-radius: 7px; overflow: hidden; background: rgb(17 21 28 / 0.82); }
+.segmented button { padding: 0.35rem 0.7rem; font-size: 0.75rem; cursor: pointer; color: var(--color-muted); }
+.segmented button + button { border-left: 1px solid var(--color-line); }
+.segmented button[aria-pressed="true"] { background: #2b3546; color: var(--color-fg); }
+.key { display: inline-block; width: 14px; height: 3px; margin-right: 6px; vertical-align: middle; }
+.inspector {
+  position: absolute; right: 1rem; top: 3.6rem; width: 15.5rem; max-height: calc(100% - 4.5rem); overflow: auto;
+  display: flex; flex-direction: column; gap: 0.6rem; padding: 0.75rem; font-size: 0.72rem;
+  border: 1px solid var(--color-line); border-radius: 8px; background: rgb(23 28 37 / 0.94);
+}
+@media (max-width: 40rem) { .inspector { top: auto; bottom: 0.5rem; left: 1rem; right: 1rem; width: auto; max-height: 45%; } }
+.scrubber { display: flex; align-items: center; gap: 0.75rem; border-top: 1px solid var(--color-line); background: var(--color-panel); padding: 0.5rem 1rem; }
+
+/* ---- parts panel and tutorial ---- */
+.parts-panel {
+  position: absolute; left: 1rem; top: 6rem; width: 13rem; max-height: calc(100% - 11rem); overflow: auto;
+  display: flex; flex-direction: column; gap: 0.45rem; padding: 0.75rem; font-size: 0.75rem;
+  border: 1px solid var(--color-line); border-radius: 8px; background: rgb(23 28 37 / 0.94);
+}
+.parts-panel input { accent-color: var(--color-accent); }
+.parts-button { position: absolute; left: 1rem; top: 3.5rem; background: rgb(29 36 48 / 0.92); padding: 0.25rem 0.7rem; font-size: 0.75rem; }
+.overlay { position: fixed; inset: 0; z-index: 30; display: flex; justify-content: center; background: rgb(8 10 14 / 0.75); padding: 1rem; }
+.sheet {
+  display: flex; flex-direction: column; gap: 0.9rem; width: 100%; max-width: 40rem; overflow: auto; padding: 1rem;
+  font-size: 0.8rem; line-height: 1.5; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-panel);
+}
+.sheet > * { flex-shrink: 0; }
+
+/* ---- PDF import ---- */
+.import-sheet { max-width: 64rem; }
+.import-cols { display: grid; grid-template-columns: 1fr; gap: 0.75rem; }
+@media (min-width: 48rem) { .import-cols { grid-template-columns: 1fr 1fr; } }
+.import-text {
+  width: 100%; padding: 0.5rem; resize: vertical;
+  border: 1px solid var(--color-line); border-radius: 6px;
+  background: var(--color-well); color: var(--color-fg);
+  font-family: var(--font-mono); font-size: 12px; line-height: 1.45;
+}
+.import-warnings {
+  display: flex; flex-direction: column; gap: 0.25rem;
+  padding: 0.6rem 0.75rem; font-size: 0.75rem;
+  border: 1px solid var(--color-line); border-radius: 6px; background: var(--color-well);
+}
+.import-swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; border: 1px solid var(--color-line); }

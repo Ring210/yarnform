@@ -1,0 +1,111 @@
+# GRIO AMIGURUMI - Yarnform Studio notation (US terms)
+# Size about 15 cm / 6 in. Hook 3.5 mm (E-4) or one size below label.
+# Yarn weight: worsted (#4). Studio slider: Yarn Weight = Worsted.
+# Material: anti-pilling acrylic (brushes fluffy) or cotton blend.
+# Colors: cream #F1E6CE, brown #8B5A2B, dk brown #4A2C17,
+#         red #C0392B, gold #D4A72C, black (eyes, mouth)
+# Stuffing: polyester fiberfill. Body firm, arms light, boots filled.
+#           Hat, bandana, vest, belt, buckle: no stuffing.
+# Eyes: 8 mm safety eyes (embroider instead for a child under 3).
+
+# ---- BODY (cream), stuff firmly before Rnd 18
+[Part: Body]
+[Eye: rnd 11, angle -35]
+[Eye: rnd 11, angle 35]
+[Mouth: rnd 9]
+[Yarn: Acrylic] [Color: #F1E6CE]
+Rnd 1: mr, sc 6 (6)
+Rnd 2: inc x 6 (12)
+Rnd 3: [sc 1, inc] x 6 (18)
+Rnd 4: [sc 2, inc] x 6 (24)
+Rnd 5: [sc 3, inc] x 6 (30)
+Rnd 6: [sc 4, inc] x 6 (36)
+Rnds 7-14: sc 36 (36)
+Rnd 15: [sc 4, dec] x 6 (30)
+Rnd 16: [sc 3, dec] x 6 (24)
+Rnd 17: [sc 2, dec] x 6 (18)
+Rnd 18: [sc 1, dec] x 6 (12)
+Rnd 19: dec x 6 (6)
+
+# ---- ARMS (cream, make 2), lightly stuffed
+[Part: Arm]
+[Attach: rnd 11, angle -80, point -45]
+[Attach: rnd 11, angle 80, point -45]
+Rnd 1: mr, sc 6 (6)
+Rnd 2: [sc 1, inc] x 3 (9)
+Rnds 3-5: sc 9 (9)
+Rnd 6: [sc 1, dec] x 3 (6)
+
+# ---- BOOTS (brown, make 2), stuffed
+[Part: Boot]
+[Attach: rnd 3, angle -30, point -10]
+[Attach: rnd 3, angle 30, point -10]
+[Color: #8B5A2B]
+Rnd 1: mr, sc 6 (6)
+Rnd 2: inc x 6 (12)
+Rnd 3: BLO sc 12 (12)
+Rnds 4-5: sc 12 (12)
+# dk brown last round stands in for the optional cuff
+[Color: #4A2C17]
+Rnd 6: [sc 2, dec] x 3 (9)
+
+# ---- VEST (brown, worked flat), opening at front
+[Part: Vest, unstuffed]
+[Wrap: rnd 1, angle 180, upward]
+[Color: #8B5A2B]
+Row 1: ch 30 (30)
+Rows 2-6: sc 30, ch 1, turn (30)
+# armholes
+Row 7: sc 7, ch 6, sk 6, sc 4, ch 6, sk 6, sc 7, ch 1, turn (30)
+Rows 8-9: sc 30, ch 1, turn (30)
+Row 10: [sc 4, dec] x 5 (25)
+
+# ---- BANDANA (red, worked flat), point down at front
+[Part: Bandana, unstuffed]
+[Wrap: rnd 8, angle 0]
+[Color: #C0392B]
+Row 1: ch 20 (20)
+Row 2: sc 20, ch 1, turn (20)
+Row 3: dec, sc 16, dec, ch 1, turn (18)
+Row 4: dec, sc 14, dec, ch 1, turn (16)
+Row 5: dec, sc 12, dec, ch 1, turn (14)
+Row 6: dec, sc 10, dec, ch 1, turn (12)
+Row 7: dec, sc 8, dec, ch 1, turn (10)
+Row 8: dec, sc 6, dec, ch 1, turn (8)
+Row 9: dec, sc 4, dec, ch 1, turn (6)
+Row 10: dec, sc 2, dec, ch 1, turn (4)
+Row 11: dec x 2, ch 1, turn (2)
+Row 12: dec (1)
+
+# ---- BELT (dk brown), ring around the body
+[Part: Belt, unstuffed]
+[Wrap: rnd 6, angle 0]
+[Color: #4A2C17]
+Rnd 1: ch 36 (36)
+Rnd 2: sc 36 (36)
+
+# ---- BUCKLE (gold), sewn flat on the belt
+[Part: Buckle, unstuffed]
+[Wrap: rnd 6, angle 0]
+[Color: #D4A72C]
+Rnd 1: ch 7 (7)
+Rnd 2: [inc, sc 1] x 3, inc (11)
+
+# ---- HAT (brown), crown then brim
+[Part: Hat, unstuffed]
+[Wear: rnd 15]
+[Color: #8B5A2B]
+Rnd 1: mr, sc 6 (6)
+Rnd 2: inc x 6 (12)
+Rnd 3: [sc 1, inc] x 6 (18)
+Rnd 4: [sc 2, inc] x 6 (24)
+Rnd 5: BLO sc 24 (24)
+Rnds 6-8: sc 24 (24)
+# dk brown round = hat band
+[Color: #4A2C17]
+Rnd 9: sc 24 (24)
+[Color: #8B5A2B]
+Rnd 10: FLO [sc 3, inc] x 6 (30)
+Rnd 11: [sc 4, inc] x 6 (36)
+Rnd 12: [sc 5, inc] x 6 (42)
+Rnd 13: sc 42 (42)
